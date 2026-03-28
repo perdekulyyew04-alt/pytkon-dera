@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Kafe</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="menu">
+
+    <h1 class="welcome">👋 Hoş Geldiniz</h1>
+    <button onclick="location.href='gelir.html'">💰 Günlük Gelir</button>
+    <button onclick="location.href='stok.html'">📦 Stok Kontrol</button>
+    <button onclick="location.href='coksatilan.html'">🔥 En Çok Satılan</button>
+    
+</div>
+
+
+<div class="sepet">
+    <h2>🛒 Sipariş Ver</h2>
+</div>
+
+<div class="siparis">
+    
+    <input type="text" id="musteri" placeholder="Müşteri adı">
+    
+    <select id="urun">
+        <option value="kahve">Kahve</option>
+        <option value="cay">Çay</option>
+        <option value="pasta">Pasta</option>
+        <option value="hamburger">Hamburger</option>
+        <option value=" kızartma">Kızarmış Tovuk Patates kızartamsı</option>
+    </select>
+
+    <input type="number" id="adet" placeholder="Adet">
+
+    <button onclick="siparisEkle()">Sipariş Ekle</button>
+</div>
+
+<h3 id="sonuc"></h3>
+
+<div class="gelen">
+    <h2>Ürünler</h2>
+</div>
+
+<div class="urunler">
+
+    <div class="kart">
+        <img src="./images/Çay-mı-kahve-mi-hangisi-daha-faydalı_01.jpg">
+        <h3>Kahve</h3>
+        <p>65 TL</p>
+    </div>
+
+    <div class="kart">
+        <img src="./images/4a982af9d01e88272778781b6dd2c266.jpg">
+        <h3>Çay</h3>
+        <p>45 TL</p>
+    </div>
+
+    <div class="kart">
+        <img src="./images/kedidili_pasta.webp">
+        <h3>Pasta</h3>
+        <p>235 TL</p>
+    </div>
+
+    <div class="kart">
+        <img src="https://cdn.pixabay.com/photo/2016/03/05/19/02/hamburger-1238246_1280.jpg">
+        <h3>Hamburger</h3>
+        <p>250 TL</p>
+    </div>
+
+    <div class="kart">
+        <img src="./images/depositphotos_214620268-stock-photo-fried-chicken-french-fries-nuggets.jpg">
+        <h3> kızartma</h3>
+        <p>150 TL</p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
